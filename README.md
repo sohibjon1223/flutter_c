@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # c_lfutter
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# flutter_c
+>>>>>>> 75dec85afbdedf4610162336f0a384f08f2958ef
